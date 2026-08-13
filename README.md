@@ -4,7 +4,7 @@
 
 I enjoy building projects that combine AI, software, and design. I'm always exploring new technologies, participating in hackathons, and contributing to student communities.
 
-## Currently
+## 🚀 Currently
 
 - 🌱 Learning Machine Learning & AI
 - 💻 Improving my Data Structures and Python
