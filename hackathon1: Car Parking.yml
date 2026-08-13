@@ -1,0 +1,48 @@
+🚗 Smart Parking System:
+
+A smart parking web application built to simplify the process of finding, reserving, and managing parking spaces. This project was developed during a 24-hour hackathon with the aim of creating a user-friendly solution that reduces the time spent searching for parking while improving parking space utilization.
+
+📖 Overview:
+Finding a parking spot in busy areas can be frustrating and time-consuming. Our Smart Parking System provides a digital platform where users can
+
+🔍 View available parking slots in real time
+🅿️ Reserve parking spaces
+👤 Manage their bookings through a personalized dashboard
+📱 Access the platform through a clean and responsive interface
+
+The project focuses on making parking more efficient, convenient, and accessible.:
+
+✨ Features:
+- User Registration & Login
+- Interactive User Dashboard
+- View Available Parking Slots
+- Reserve Parking Spaces
+- Booking History
+- Responsive UI
+- Simple and Intuitive Navigation
+
+🛠️ Tech Stack:
+
+Frontend:
+- HTML5
+- CSS3
+- JavaScript
+
+Backend:
+- Python
+- Deployment
+- Netlify (Frontend)
+
+🎯 Problem Statement:
+Urban areas face increasing parking challenges due to limited parking availability and inefficient space management. Drivers often waste valuable time searching for empty parking spots, leading to traffic congestion and unnecessary fuel consumption.
+This project aims to provide a simple digital solution that streamlines the parking process through an easy-to-use booking platform.
+
+💡 Future Improvements:
+- Live parking slot updates using IoT sensors
+- QR Code based entry and exit
+- Online Payment Integration
+- Google Maps Integration
+- AI-based Parking Availability Prediction
+- Admin Dashboard
+- Email & SMS Notifications
+- Vehicle Number Recognition (ANPR)
